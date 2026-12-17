@@ -1,0 +1,6 @@
+{
+  "name": "Du khách Nhí Xanh Quảng Ninh",
+  "description": "Trò chơi giáo dục tương tác bảo vệ môi trường du lịch Quảng Ninh dành cho học sinh Tiểu học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
